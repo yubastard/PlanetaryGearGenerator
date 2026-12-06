@@ -1,0 +1,16 @@
+{
+    "fileFormatVersion": "1",
+    "parameterSets": {
+        "New set 1": {
+            "D": "40",
+            "P": "45",
+            "T": "15",
+            "approximate_number_of_teeth_on_sun": "9",
+            "nTwist": "1",
+            "number_of_planets": "5",
+            "number_of_teeth_on_planets": "7",
+            "tol": "0.14999999999999999",
+            "w": "8"
+        }
+    }
+}
