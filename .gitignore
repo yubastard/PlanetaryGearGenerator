@@ -1,0 +1,7 @@
+# Generated geometry and previews
+*.stl
+*.3mf
+*.off
+*.csg
+*.png
+__pycache__/
