@@ -23,4 +23,4 @@ The original gear equations and defaults are unchanged. Not every parameter comb
 OpenSCAD 2026.11-RC1 successfully rendered and exported manifold STL geometry for the original default, saved preset and an additional 22 x 7 mm configuration with three planets. Interactive preview, component separation, exact dimensions and physical printing remain to be validated. Remote preview image generation failed due to unavailable framebuffer support.
 
 ## License
-Gear design and derivative source: CC BY-SA 3.0 Unported (see LICENSE and ATTRIBUTION.md for provenance and verification limitations). AI_CONTEXT scaffolding retains its separate MIT license in LICENSE-AI_CONTEXT.
+Gear design and derivative source: CC BY-SA 4.0 International (see LICENSE and ATTRIBUTION.md). AI_CONTEXT scaffolding retains its separate MIT license in LICENSE-AI_CONTEXT.
