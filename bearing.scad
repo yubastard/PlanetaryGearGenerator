@@ -38,10 +38,6 @@ translate([0,0,T/2]){
 	difference(){
 		cylinder(r=D/2,h=T,center=true,$fn=100);
 		herringbone(nr,pitch,P,DR,-tol,helix_angle,T+0.2);
-		difference(){
-			translate([0,-D/2,0])rotate([90,0,0])monogram(h=10);
-			cylinder(r=D/2-0.25,h=T+2,center=true,$fn=100);
-		}
 	}
 	rotate([0,0,(np+1)*180/ns+phi*(ns+np)*2/ns])
 	difference(){
@@ -73,16 +69,6 @@ flat_extrude(h=gear_thickness,flat=flat)translate([0,-clearance*cos(pressure_ang
 	}
 }
 
-//module monogram(h=1)
-//linear_extrude(height=h,center=true)
-//translate(-[3,2.5])union(){
-//	difference(){
-//		square([4,5]);
-//		translate([1,1])square([2,3]);
-//	}
-//	square([6,1]);
-//	translate([0,2])square([2,1]);
-//}
 
 module herringbone(
 	number_of_teeth=15,
